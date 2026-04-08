@@ -72,7 +72,7 @@ div[data-testid="stVerticalBlock"]:has(#chat-footer-root) {
 .chat-note { margin: 0.3rem 0 0.6rem 2.05rem; color: #d4dcff; font-size: 0.9rem; }
 .footer-label { margin: 0 0 0.35rem 0.1rem; color: #e3eaff; font-size: 0.86rem; }
 .send-row-fix { margin-top: 0.16rem; }
-div[data-testid="stVerticalBlock"]:has(#answer-row-root) { padding-left: 0.5rem; padding-right: 0.5rem; }
+div[data-testid="stVerticalBlock"]:has(#answer-row-root) { padding: 0 0.5rem 0.5rem 0.5rem; }
 .stSelectbox label { color: #e6ecff !important; font-weight: 600; }
 div[data-baseweb="select"] > div { background: rgba(10, 20, 78, 0.75) !important; border: 1px solid rgba(126, 215, 255, 0.28) !important; border-radius: 12px !important; }
 .stButton > button {
