@@ -1,0 +1,58 @@
+{
+  "How does DNS work?": {
+    "response1": "The browser sends a request to a DNS resolver",
+    "response2": "The resolver queries multiple servers to find the IP",
+    "response3": "The root server stores all domain-to-IP mappings permanently",
+    "response4": "The browser connects to the returned IP",
+    "answer": "3"
+  },
+  "How does HTTP work?": {
+    "response1": "Client sends an HTTP request",
+    "response2": "Server processes the request",
+    "response3": "HTTP is always persistent by default without headers",
+    "response4": "Server sends back a response",
+    "answer": "3"
+  },
+  "What is a database index?": {
+    "response1": "It is a data structure like B-",
+    "response2": "It allows faster lookups",
+    "response3": "Indexes always improve write performance",
+    "response4": "It uses additional storage",
+    "answer": "3"
+  },
+  "How does caching work?": {
+    "response1": "Data is stored in memory",
+    "response2": "Reduces backend load",
+    "response3": "Cache always contains the latest data",
+    "response4": "Improves response time",
+    "answer": "3"
+  },
+  "What is REST API?": {
+    "response1": "REST stands for Representational State Transfer",
+    "response2": "It uses standard HTTP methods like GET, POST, PUT, DELETE",
+    "response3": "It is stateless by design",
+    "response4": "It separates client and server concerns",
+    "answer": "None"
+  },
+  "What is a load balancer?": {
+    "response1": "It distributes incoming traffic across servers",
+    "response2": "It improves availability and reliability",
+    "response3": "It helps prevent overload on a single server",
+    "response4": "It can work at different layers like L4 and L7",
+    "answer": "None"
+  },
+  "How does HTTPS work?": {
+    "response1": "HTTPS uses TLS for encryption",
+    "response2": "It ensures secure communication",
+    "response3": "It encrypts only the response, not the request",
+    "response4": "It uses certificates for authentication",
+    "answer": "3"
+  },
+  "What is Docker?": {
+    "response1": "Docker is used for containerization",
+    "response2": "Containers share the host OS kernel",
+    "response3": "Each container runs a full independent OS",
+    "response4": "It helps in consistent deployment",
+    "answer": "3"
+  }
+}
