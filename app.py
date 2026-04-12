@@ -5,7 +5,7 @@ from html import escape
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="AI Hallucination Challenge", page_icon="🧠", layout="wide")
+st.set_page_config(page_title="Fact or Fiction", page_icon="🧠", layout="wide")
 
 st.markdown(
     """
@@ -90,7 +90,7 @@ div[data-baseweb="select"] > div { background: rgba(10, 20, 78, 0.75) !important
 st.markdown(
     """
 <div class="hero-wrap">
-  <h1 class="hero-title">🧠 AI Hallucination Challenge</h1>
+  <h1 class="hero-title">🧠 Fact or Fiction</h1>
   <p class="hero-sub">Ask by selecting a concept, review AI responses, and spot the hallucination.</p>
 </div>
 """,
